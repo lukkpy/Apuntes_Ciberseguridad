@@ -1,0 +1,49 @@
+PRIMER NIVEL:
+
+Primero use ls para saber que archivos habian, ahi descrubri que solo estaba
+el archivo readme, asi que use cat readme para leer lo que decia
+
+Clave: 6y2kwnwK6grgvwvpvLaa2T1cpFEKOhNR
+
+SEGUNDO NIVEL:
+
+Puse ls para ver que habia, y solo existia el archivo "-" asi que intente leerlo con cat
+pero entre en un bucle, asi que tuve que pedirle ayuda a gemini. Lo que paso es que
+necesitaba poner el comando "./" antes del "-" para que lo leyera. Al poner un guion
+tras el comando cat, Linux esperaba instrucciones para escribir el archivo, por eso
+terminé en el bucle. Al usar el punto y barra le digo a la maquina "No esperes respuesta
+de mi, quiero que abras el archivo llamado - en esta carpeta".
+
+Clave: PK8fYLZg2hnHSz83plBL1iEPKdD3QToB
+
+TERCER NIVEL:
+
+El archivo contenía espacios y "-" asi que use primero el "./" aprendido
+para comenzar a leerlo, y luego utilice "\" antes de cada espacio para que
+linux lo entendiera, de la forma cat ./--spaces\ in\ this\ filename--
+
+Clave: 7ZZ2LFrykP2zEyvBl4m3clcL7tGYJPME
+
+CUARTO NIVEL: 
+
+Primero use ls para saber que habia, luego entre al directorio inhere usando cd
+luego no habia nada con ls, pero con ls -la habia un archivo oculto que pude
+abrir usando cat ...nombre del archivo
+
+Clave= xzTXq1rDJQVVAzdv5cHq1TQytTWufAMq
+
+QUINTO NIVEL:
+
+Para este abri cada archivo con el cat hasta encontrar la clave, como cada 
+archivo empezaba con "-" tuve que usar el ./ antes del nombre
+
+Clave: 6C7h9GD8M6ai5nr7wo1RonrzFjj9yIrG
+
+SEXTO NIVEL:
+
+Al existir tantas carpetas tuve que usar el comando find, especificamente 
+find . -type f -size 1033c, en donde el punto significa buscar en todas las
+subcarepetas de la carpeta el -type f dice que busque un archivo, "file", y
+-size 1033c, le dice que busque el archivo que pese 1033 bytes
+
+Clave: pXa26xhMWaC2SvDotA4r9EgZkulOeSBW
