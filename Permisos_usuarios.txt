@@ -1,0 +1,13 @@
+En este archivo explicare con mis palabras los principales comandos que aprendi durante la semana:
+
+useradd -m -s /bin/bash usuario: se agrega un nuevo usuario, con el "-m" se crea un directorio home para la casa y con el "-s" se agrega la shell clasica que puede usar tab y otras opciones que es la bin/bash
+
+usermod -aG grupo usuario: se agrega un usuario a un grupo
+
+gpasswd -d usuario grupo: se elimina a un usuario de un grupo
+
+chown usuario:grupo directorio: quiere decir change owner por lo que cambia el dueño y grupo del directorio especifico, por ejemplo al crear una carpeta usando sudo el dueño automatico es root pero al usar esto puedes cambiar al dueño a un usuario
+
+chmod 777 archivo: cambia los permisos para un archivo o directorio especifico, con 4-r, 2-w, 1-x. donde cada columna representa Propietario/Grupos/Otros
+
+su - usuario: switch user, cambia de usuario, y al usar el "-" hace que se cambie totalmente, cambiando de directorio home
