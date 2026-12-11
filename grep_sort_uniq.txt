@@ -16,7 +16,7 @@ sort -n archivo: ordena una lista en un archivo de manera numerica de menor a ma
 
 sort -u archivo: ordena y filtra las lineas repetidas, mostrando las que salen una sola vez
 
-sort -r archivo: ordena al reves los archivos, estas opciones se pueden combinar por lo que sort -un ordenaria de mayor a menor los numeros
+sort -r archivo: ordena al reves los archivos, estas opciones se pueden combinar por lo que sort -un ordenaria de menor a mayor los numeros
 
 uniq archivo: filtra los arhivos repetidos mostrandolos una sola vez, pero para que cuenten como repetidos tienen que estar pegados, por eso es recomendable hacer un sort antes del unique.
 
