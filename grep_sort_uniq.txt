@@ -18,10 +18,10 @@ sort -u archivo: ordena y filtra las lineas repetidas, mostrando las que salen u
 
 sort -r archivo: ordena al reves los archivos, estas opciones se pueden combinar por lo que sort -un ordenaria de mayor a menor los numeros
 
-unique archivo: filtra los arhivos repetidos mostrandolos una sola vez, pero para que cuenten como repetidos tienen que estar pegados, por eso es recomendable hacer un sort antes del unique.
+uniq archivo: filtra los arhivos repetidos mostrandolos una sola vez, pero para que cuenten como repetidos tienen que estar pegados, por eso es recomendable hacer un sort antes del unique.
 
-unique -d archivo: muestra solo las lineas repetidas
+uniq -d archivo: muestra solo las lineas repetidas
 
-unique -c archivo: muestra cada linea y en la izquierda cuantas veces se repite
+uniq -c archivo: muestra cada linea y en la izquierda cuantas veces se repite
 
-unique -u archivo: muestra solo las lineas que aparecen una vez
+uniq -u archivo: muestra solo las lineas que aparecen una vez
