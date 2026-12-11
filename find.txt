@@ -1,0 +1,16 @@
+find [donde buscar] [filtro]
+
+1) donde buscar
+
+.: busca desde la carpeta en que estas hacia adentro
+
+/: busca por todos los archivos del sistema
+
+/ruta: busca en una ruta especifica
+
+2) filtros
+
+-name "patron": busca un patron exacto (similar a grep)
+-type f/d: filtra por el tipo de archivo f (file) o d (directory)
+-size tamaño[unidad]: filtra por el tamaño, por ejemplo -size 33c que son 33 bytes
+
