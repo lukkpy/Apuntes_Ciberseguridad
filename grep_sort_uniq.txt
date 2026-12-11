@@ -1,0 +1,27 @@
+grep: permite encontrar palabras clave en archivos
+
+grep -i "palabra clave" archivo: el i permite encontrar palabras sin importar las mayusculas, asi "xd" = "XD" = "xD"
+
+grep -v "palabra clave" archivo: el v hace que muestre todo lo que no contenga a la palabra clave
+
+grep -c "palabra clave" archivo: cuenta y muestra el numero total de lineas donde salio el patron o palabra clave
+
+grep -n "palabra clave" archivo: el n muestra lo mismo que el grep normal las lineas donde sale el patron pero con el numero de linea en un costado
+
+sort: permite ordenar contenido de archivos
+
+sort archivo: por defecto ordena una lista en un archivo de manera alfabetica
+
+sort -n archivo: ordena una lista en un archivo de manera numerica de menor a mayor
+
+sort -u archivo: ordena y filtra las lineas repetidas, mostrando las que salen una sola vez
+
+sort -r archivo: ordena al reves los archivos, estas opciones se pueden combinar por lo que sort -un ordenaria de mayor a menor los numeros
+
+unique archivo: filtra los arhivos repetidos mostrandolos una sola vez, pero para que cuenten como repetidos tienen que estar pegados, por eso es recomendable hacer un sort antes del unique.
+
+unique -d archivo: muestra solo las lineas repetidas
+
+unique -c archivo: muestra cada linea y en la izquierda cuantas veces se repite
+
+unique -u archivo: muestra solo las lineas que aparecen una vez
