@@ -10,7 +10,7 @@ find [donde buscar] [filtro]
 
 2) filtros
 
--name "patron": busca un patron exacto (similar a grep)
+-name "patron": busca un nombre exacto
 -type f/d: filtra por el tipo de archivo f (file) o d (directory)
 -size tamaño[unidad]: filtra por el tamaño, por ejemplo -size 33c que son 33 bytes
 
